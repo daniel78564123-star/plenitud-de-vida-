@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Reemplazar con el dominio definitivo al publicar
+Sitemap: https://iddplenitud.org/sitemap.xml
